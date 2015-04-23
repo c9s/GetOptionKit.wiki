@@ -26,6 +26,8 @@ $opt->add( 'file:', 'with file type value' )
     ->isa('file');
 ```
 
+To ensure the given value is a valid datetime string, the value will be passed to `DateTime` object:
+
 ```php
 $opt->add( 'date:' , 'with date type value' )
     ->isa('date');
