@@ -39,3 +39,17 @@ Retrieving value with short option name also works:
 ```php
 $f = $result->f;
 ```
+
+
+### Incremental Flag
+
+To make something like `-vvv` works, you can define an option with `incremental()`. a common use case would be something like this:
+
+```php
+$options->add('v|verbose', 'verbose mode')
+   ->isa('Number')
+   ->incremental()
+```
+
+And when you pass `-vvv`, you shall get `$result->verbose = 3` for instance.
+
