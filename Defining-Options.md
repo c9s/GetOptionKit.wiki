@@ -29,7 +29,7 @@ $parser = new OptionParser($specs);
 $result = $parser->parse($argv);
 ```
 
-To retrieve the option values, just use the option name to get from the result object:
+To retrieve the option value, just use the option name to get the value from the result object:
 
 ```php
 $splFileInfo = $result->output;  // defined with isa=File
