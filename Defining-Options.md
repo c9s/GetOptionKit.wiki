@@ -40,6 +40,20 @@ Retrieving value with short option name also works:
 $f = $result->f;
 ```
 
+### Flag option
+
+To have a simple boolean option, you can use a flag option. it's pretty simple to define with a simple spec string
+
+```php
+$options->add('d');
+// even with long option name
+
+$options->add('d|debug');
+```
+
+
+
+
 
 ### Incremental Flag
 
