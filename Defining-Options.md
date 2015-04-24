@@ -24,6 +24,7 @@ You then pass the specs object to the parser to make everything work:
 
 ```php
 use GetOptionKit\OptionParser;
+
 $parser = new OptionParser($specs);
 $result = $parser->parse($argv);
 ```
@@ -42,17 +43,6 @@ Retrieving value with short option name also works:
 $f = $result->f;
 ```
 
-### Flag option
-
-To have a simple boolean option, you can use a flag option. it's pretty simple to define with a simple spec string
-
-```php
-$options->add('d');
-// even with long option name
-
-$options->add('d|debug');
-```
-
 
 ## Option Spec
 
@@ -63,6 +53,18 @@ $options->add('d|debug');
 | `f|foo:` | f          | foo       | require a value                                  | `--foo 123`                       |
 | `f|foo+` | f          | foo       | require at least one value, but accept 1+ values | `--foo 1 --foo 2 --foo 3 --foo 4` |
 | `f|foo?` | f          | foo       | optional value. being used with defaultValue     | `--foo`, `--foo output.txt`           |
+
+
+### Flag option
+
+To have a simple boolean option, you can use a flag option. it's pretty simple to define with a simple spec string
+
+```php
+$options->add('d');
+// even with long option name
+
+$options->add('d|debug');
+```
 
 ### Incremental Flag
 
