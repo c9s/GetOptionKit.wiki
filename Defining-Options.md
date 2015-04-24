@@ -52,6 +52,12 @@ $options->add('d|debug');
 ```
 
 
+## Option Spec
+
+
+|  Spec |        |
++-------+--------+
+|       |        |
 
 
 
@@ -66,4 +72,3 @@ $options->add('v|verbose', 'verbose mode')
 ```
 
 And when you pass `-vvv`, you shall get `$result->verbose = 3` for instance.
-
