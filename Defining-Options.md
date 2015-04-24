@@ -60,7 +60,7 @@ $options->add('d|debug');
 | `f|foo`  | f          | foo       | flag                                             | `-f`, `--foo`                     |
 | `f|foo:` | f          | foo       | require a value                                  | `--foo 123`                       |
 | `f|foo+` | f          | foo       | require at least one value, but accept 1+ values | `--foo 1 --foo 2 --foo 3 --foo 4` |
-| `f|foo?` | f          | foo       | optional value. being used with defaultValue     | --foo, --foo output.txt           |
+| `f|foo?` | f          | foo       | optional value. being used with defaultValue     | `--foo`, `--foo output.txt`           |
 
 ### Incremental Flag
 
