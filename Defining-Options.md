@@ -55,11 +55,13 @@ $options->add('d|debug');
 ## Option Spec
 
 
-|  Spec |        |
-+-------+--------+
-|       |        |
-
-
+| Spec     | short name | long name | option type                                      | accept input                    |
+|----------|------------|-----------|--------------------------------------------------|---------------------------------|
+| "f"      | f          |           | flag                                             | -f                              |
+| "f|foo"  | f          | foo       | flag                                             | -f, -foo                        |
+| "f|foo:" | f          | foo       | require a value                                  | --foo 123                       |
+| "f|foo+" | f          | foo       | require at least one value, but accept 1+ values | --foo 1 --foo 2 --foo 3 --foo 4 |
+| "f|foo?" | f          | foo       | optional value. being used with defaultValue     | -                               |
 
 ### Incremental Flag
 
