@@ -1,4 +1,7 @@
+GetOptionKit let you define the option specs in object oriented syntax by using `GetOptionKit\OptionCollection` class:
+
 ```php
+use GetOptionKit\OptionCollection;
 $specs = new OptionCollection;
 $specs->add('f|foo:', 'option requires a value.' )
     ->isa('String');
@@ -14,4 +17,25 @@ $specs->add('o|output?', 'option with optional value.' )
     ->isa('File')
     ->defaultValue('output.txt')
     ;
+```
+
+You then pass the specs object to the parser to make everything work:
+
+```php
+$parser = new OptionParser($specs);
+$result = $parser->parse($argv);
+```
+
+To retrieve the option values, just use the option name to get from the result object:
+
+```php
+$splFileInfo = $result->output;  // defined with isa=File
+$boolValue = $result->zoo; // true or false
+$foo = $result->foo;
+```
+
+Retrieving value with short option name also works:
+
+```php
+$f = $result->f;
 ```
