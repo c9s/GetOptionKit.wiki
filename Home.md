@@ -1,4 +1,4 @@
-Welcome to the GetOptionKit wiki!
+GetOptionKit is a powerful PHP library for parsing command-line options.
 
 - [[Defining Options]]
 - [[Option Trigger]]
