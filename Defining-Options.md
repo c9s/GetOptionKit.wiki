@@ -4,6 +4,7 @@ There are 3 basic components for parsing command-line options:
 - `GetOptionKit\OptionParser`     - this is option parser, you pass the option specification to the parser to make it work with the given `$argv`.
 - `GetOptionKit\OptionResult`     - this is for storing parsed option result, which implements the `ArrayAccess` and `IteratorAggregator` interface so you can manipulate the option values very easily.
 
+### OptionCollection
 
 GetOptionKit let you define the option specs in object oriented syntax by using `GetOptionKit\OptionCollection` class:
 
@@ -27,6 +28,8 @@ $specs->add('o|output?', 'option with optional value.' )
     ;
 ```
 
+### OptionParser
+
 You then pass the specs object to the parser to make everything work:
 
 ```php
@@ -35,6 +38,8 @@ use GetOptionKit\OptionParser;
 $parser = new OptionParser($specs);
 $result = $parser->parse($argv);
 ```
+
+### OptionResult
 
 To retrieve the option value, just use the option name to get the value from the result object:
 
