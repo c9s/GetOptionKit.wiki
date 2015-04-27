@@ -1,3 +1,10 @@
+There are 3 basic components for parsing command-line options:
+
+- `GetOptionKit\OptionCollection` - this is used to define option specification.
+- `GetOptionKit\OptionParser`     - this is option parser, you pass the option specification to the parser to make it work with the given `$argv`.
+- `GetOptionKit\OptionResult`     - this is for storing parsed option result, which implements the `ArrayAccess` and `IteratorAggregator` interface so you can manipulate the option values very easily.
+
+
 GetOptionKit let you define the option specs in object oriented syntax by using `GetOptionKit\OptionCollection` class:
 
 ```php
