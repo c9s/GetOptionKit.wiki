@@ -32,3 +32,22 @@ To ensure the given value is a valid datetime string, the value will be passed t
 $opt->add( 'date:' , 'with date type value' )
     ->isa('date');
 ```
+
+### Other Type Constraints
+
+```php
+$specs->add('ip+', 'Ip constraint' )
+    ->isa('Ip');
+
+$specs->add('ip+', 'Ip constraint' )
+    ->isa('Ipv4');
+
+$specs->add('email+', 'Email address constraint' )
+    ->isa('Email');
+
+$specs->add('z|zoo?', 'option with optional value.' )
+    ->isa('Boolean');
+
+$specs->add('file:', 'option value should be a file.' )
+    ->isa('File');
+```
