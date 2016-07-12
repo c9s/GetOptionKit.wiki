@@ -55,6 +55,12 @@ Retrieving value with short option name also works:
 $f = $result->f;
 ```
 
+To get the parsed arguments, you can do:
+
+```php
+$args = $result->getArguments();
+```
+
 
 ## Option Spec
 
