@@ -29,6 +29,8 @@ try {
 
 The Result object implements ArrayAccess interface and `__get` magic method.
 
+Note that OptionParser skip the first argument by default (the first element in the argv is the program name)
+
 When you want to get the raw option object,
 you use array access syntax to get the option object:
 
